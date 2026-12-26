@@ -3,7 +3,10 @@ import re
 from collections import defaultdict
 from functools import lru_cache
 
-from catalog import CATALOG, PROJECT, read_json
+if __package__:
+    from .catalog import CATALOG, PROJECT, read_json
+else:
+    from catalog import CATALOG, PROJECT, read_json
 
 # These teaching equivalents occur in the numbered 생활방언 dialogues.
 # The quiz seeds provide the same fields for the rest of the core vocabulary.

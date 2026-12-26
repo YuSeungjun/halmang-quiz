@@ -1,0 +1,190 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "credits": [
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "name": "용머리해안",
+  "title": "용머리해안",
+  "region": "서귀포시 안덕면",
+  "place": "바닷길은 지도에 나온 탐방로를 따랐어요. 암벽의 층과 파도, 밀물 때 물이 차오르는 높이는 사진을 보고 그렸어요.",
+  "isoLabel": "해안 전경",
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "층층이 드러난 절벽 아래로 좁은 바윗길이 이어져요. 파도가 바위를 깎아 만든 길이에요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500471"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "tide",
+      "label": "밀물",
+      "camera": {
+        "yaw": -54,
+        "pitch": 24,
+        "zoom": 1.69,
+        "x": 5,
+        "y": -9,
+        "z": 13
+      },
+      "note": {
+        "text": "물이 차오르면 바윗길이 잠겨요. 만조 때나 파도가 높은 날에는 탐방로를 닫기도 해요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500471"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "layers",
+      "label": "절벽의 지층",
+      "camera": {
+        "yaw": -62,
+        "pitch": 20,
+        "zoom": 2.9,
+        "x": 15,
+        "y": -8,
+        "z": 12
+      }
+    },
+    {
+      "id": "path",
+      "label": "바닷길",
+      "camera": {
+        "yaw": -150,
+        "pitch": 25,
+        "zoom": 2.32,
+        "x": -44,
+        "y": 13,
+        "z": 8
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -64,
+      "pitch": 34,
+      "zoom": 1.28,
+      "x": 0,
+      "y": 20,
+      "z": 11
+    },
+    "bird": {
+      "yaw": -86,
+      "pitch": 72,
+      "zoom": 0.94,
+      "x": 0,
+      "y": 12,
+      "z": 5
+    }
+  },
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "바닷길은 지도에 나온 탐방로를 따랐어요. 암벽의 층과 파도, 밀물 때 물이 차오르는 높이는 사진을 보고 그렸어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500471"
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,10 @@
 <title>하나라봉 · 할망의 제주어 낱말책</title>
 <link rel="icon" href="fruit.svg" type="image/svg+xml">
 <link rel="preload" href="assets/book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="masthead.css">
+<link rel="stylesheet" href="music-volume.css">
 <link rel="stylesheet" href="style.css">
+<script src="explore.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -18,6 +21,7 @@
 </symbol>
 <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm13-.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/></symbol>
 <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Zm14 0 5 6m0-6-5 6"/></symbol>
+<symbol id="music-note" viewBox="0 0 24 24"><path d="M8 17V6l11-2v11M8 9l11-2"/><g fill="currentColor" stroke="none"><ellipse cx="5.5" cy="17.5" rx="3.5" ry="2.7"/><ellipse cx="16.5" cy="15.5" rx="3.5" ry="2.7"/></g></symbol>
 <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.4 1.7c-1.1.9-2 1.2-2 3"/><circle cx="12" cy="16.7" r=".95" fill="currentColor" stroke="none"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path d="M6.5 4.8c0-.7.8-1.1 1.4-.8l12.2 7.1a1 1 0 0 1 0 1.8L7.9 20c-.6.4-1.4-.1-1.4-.8Z" fill="currentColor" stroke="none"/></symbol>
 <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="4"/></symbol>
@@ -28,6 +32,9 @@
 </symbol>
 <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19.5 6"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+<symbol id="menu-lines" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+<symbol id="exit-game" viewBox="0 0 24 24"><path d="M10 4H5v16h5m4-12 4 4-4 4m-5-4h10"/></symbol>
 <symbol id="hint" viewBox="0 0 24 24"><path d="M8.5 16c-.5-2.5-3-3-3-7a6.5 6.5 0 1 1 13 0c0 4-2.5 4.5-3 7ZM9 19h6m-5 3h4"/></symbol>
 <symbol id="again" viewBox="0 0 24 24"><path d="M4 5v6h6M4.8 10a8 8 0 1 1 .7 6"/></symbol>
 <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
@@ -43,19 +50,28 @@
   <img src="fruit.svg" alt=""><span>하나라봉</span>
   <small id="brand-status">(시험 운영 중)</small>
 </a>
-<nav class="chapter-nav" aria-label="학습 메뉴">
-<a href="#quiz" aria-current="page">낱말 퀴즈</a><a href="#translate">문장 번역</a>
+<button type="button" id="chapter-toggle" aria-expanded="false" aria-controls="chapter-nav" aria-label="사이트 메뉴"><svg class="icon" aria-hidden="true"><use href="#menu-lines"/></svg></button>
+<nav id="chapter-nav" class="chapter-nav" aria-label="학습 메뉴">
+<div class="games-nav">
+  <a href="#quiz" aria-current="page">제주어 게임</a>
+  <button type="button" id="games-toggle" aria-label="게임 목록" aria-controls="games-list" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+  <div id="games-list"><a href="#quiz">낱말 퀴즈</a><a href="doksaegi.html" data-online-game>할망의 밥상</a></div>
+</div>
+<a href="#translate">문장 번역</a><a href="#explore">제주 둘러보기</a>
 </nav>
-<nav id="quiz-settings" aria-label="퀴즈 설정"><button class="help-link" data-action="help"><svg class="icon"><use href="#help"/></svg>놀이 방법</button><button id="sound-toggle" class="sound-toggle" data-action="sound" aria-pressed="true"><svg class="icon"><use href="#sound"/></svg><span>소리 켜짐</span></button></nav>
+<nav id="quiz-settings" aria-label="퀴즈 설정">
+  <button type="button" id="round-menu" data-action="game-menu" hidden><svg class="icon" aria-hidden="true"><use href="#menu-lines"/></svg>메뉴</button>
+  <button class="help-link" data-action="help"><svg class="icon"><use href="#help"/></svg>놀이 방법</button><button id="sound-toggle" class="sound-toggle" data-action="sound" aria-pressed="true"><svg class="icon"><use href="#sound"/></svg><span>소리 켜짐</span></button>
+</nav>
 </div></header>
 <main id="main" class="shell" tabindex="-1">
 <section id="welcome">
 <div class="book-sheet welcome-sheet">
 <div class="welcome-copy">
 <div class="book-label"><svg class="icon"><use href="#stone-grandfather"/></svg>할망의 제주어 낱말책</div>
-<h1>혼저 옵서.</h1>
-<div class="translation">어서 오십시오.</div>
-<p class="intro">할망과 빈칸을 채우며 생활 속 제주어를 익혀요.</p>
+<h1>혼저 옵서</h1>
+<div class="translation">어서 오십시오</div>
+<p class="intro">할망과 같이 퀴즈를 풀며 제주어를 익혀요</p>
 <button class="primary start" data-action="start"><svg class="icon"><use href="#play"/></svg>10문제 시작하기</button>
 <div class="round-spec"><span><svg class="icon"><use href="#hangul-type"/></svg>한 판 10문제</span><i></i><span>보기 5개</span><i></i><span>문제당 30초</span></div>
 </div>
@@ -74,12 +90,26 @@
 </div>
 </section>
 </section>
-<section id="game" hidden></section>
+<section id="game" hidden>
+  <div class="game-head">
+    <span class="page-count">문제 <b>1</b> <small>/ 10</small></span>
+    <span class="trail" aria-hidden="true"></span>
+    <div class="music-control">
+      <button id="music-mute" type="button" aria-label="배경음악 음소거" title="배경음악 음소거" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#music-note"/><path class="mute-slash" d="m3 3 18 18" stroke-width="2.5"/></svg>
+      </button>
+      <input id="music-volume" type="range" min="0" max="100" value="25" aria-label="배경음악 음량" title="배경음악 음량">
+      <span id="music-level" aria-hidden="true">25%</span>
+    </div>
+  </div>
+  <div id="game-page"></div>
+  <div class="round-exit"><button type="button" data-action="game-menu"><svg class="icon" aria-hidden="true"><use href="#exit-game"/></svg>게임 나가기</button></div>
+</section>
 <section id="translation-page" aria-labelledby="translation-title" hidden>
   <header class="translation-heading">
     <div>
       <h1 id="translation-title">문장 번역</h1>
-      <p>문장을 적거나 추천 문장을 골라, 제주어와 표준어를 나란히 읽어 보세요.</p>
+      <p>번역하고 싶은 문장을 적거나 추천 문장을 골라보세요</p>
     </div>
     <div class="letter-stamp" aria-hidden="true"><img src="assets/orchard.webp" alt=""></div>
   </header>
@@ -89,20 +119,20 @@
       <div class="phrase-page source-page">
         <div class="phrase-label"><label id="source-language" for="source-example">표준어</label>
         </div>
-        <textarea id="source-example" class="ruled-text" rows="3" maxlength="300" placeholder="번역할 문장을 적어 주세요." aria-describedby="source-count"></textarea>
+        <textarea id="source-example" class="ruled-text" rows="3" maxlength="300" placeholder="번역할 문장을 적어주세요" aria-describedby="source-count"></textarea>
         <div class="source-meta"><span id="speech-status" role="status"></span><span id="source-count">0 / 300자</span></div>
       </div>
       <button type="button" id="swap-languages" class="swap-languages" aria-label="번역 방향 바꾸기" title="번역 방향 바꾸기"><svg class="icon" aria-hidden="true"><use href="#swap"/></svg></button>
       <div class="phrase-page target-page">
-        <div class="phrase-label"><h2 id="target-language">제주어</h2>
-          <button type="button" id="jeju-listen" class="sentence-listen" title="VoxCPM2 · AI Hub + JSS · 목소리 03"><span class="listen-mark" aria-hidden="true"><svg class="icon"><use href="#sound"/></svg></span><span class="listen-label">제주어 듣기</span></button>
+        <div class="phrase-label"><h2 id="target-language">제주 사투리</h2>
+          <button type="button" id="jeju-listen" class="sentence-listen"><span class="listen-mark" aria-hidden="true"><svg class="icon"><use href="#sound"/></svg></span><span class="listen-label">제주 사투리 듣기</span></button>
         </div>
         <p id="target-example" class="ruled-text" aria-live="polite" aria-atomic="true"></p>
-        <p id="result-speech-status" class="source-meta" role="status"></p>
+        <p id="result-speech-status" class="source-meta" role="status"><span id="speech-message"></span></p>
       </div>
     </div>
     <div class="phrasebook-foot">
-      <p id="translation-status" role="status"></p>
+      <p id="translation-status" role="status"><span id="translation-message"></span><span id="translation-dots" aria-hidden="true" hidden>....</span></p>
       <div class="phrase-actions">
         <button id="translation-reset" type="button"><svg class="icon" aria-hidden="true"><use href="#again"/></svg>초기화</button>
         <button class="translation-submit" type="button"><span class="submit-ribbon" aria-hidden="true"></span><span>번역하기</span><span class="submit-percent" aria-hidden="true" hidden></span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
@@ -110,7 +140,7 @@
       <progress id="translation-progress" class="visually-hidden" max="100" value="0" aria-label="번역 예상 진행률" hidden></progress>
     </div>
     <section id="word-evidence" aria-labelledby="word-evidence-title" hidden>
-      <h3 id="word-evidence-title">낱말 출처</h3>
+      <h3 id="word-evidence-title">낱말 뜻</h3>
       <ul></ul>
     </section>
   </section>
@@ -118,9 +148,9 @@
   <section class="suggestions" aria-labelledby="suggestions-title">
     <h2 id="suggestions-title"><svg class="icon" aria-hidden="true"><use href="#stone-grandfather"/></svg>추천 문장</h2>
     <div class="suggestion-list">
-      <button type="button" class="suggestion" aria-pressed="true">
+      <button type="button" class="suggestion" aria-pressed="false">
         <span class="suggestion-topic">첫인사</span><strong data-lang="jeju" hidden>혼저 옵서.</strong><strong data-lang="standard">어서 오십시오.</strong>
-        <svg class="icon" aria-hidden="true"><use href="#check"/></svg>
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
       </button>
       <button type="button" class="suggestion" aria-pressed="false">
         <span class="suggestion-topic">길 묻기</span><strong data-lang="jeju" hidden>바당드렌 어떵 갑니까?</strong><strong data-lang="standard">바다에는 어떻게 갑니까?</strong>
@@ -133,9 +163,50 @@
     </div>
   </section>
 </section>
+<section id="explore-page" aria-labelledby="atlas-title" hidden>
+  <header class="translation-heading atlas-heading">
+    <div><h1 id="atlas-title">제주 둘러보기</h1><p><span id="atlas-intro">지도에서 궁금한 장소를 눌러 미니어처를 열어 보세요.</span> <a id="atlas-place-link" target="_blank" rel="noopener noreferrer" hidden>장소 소개 보기 ↗</a></p></div>
+  </header>
+  <div class="book-sheet atlas-spread">
+    <div class="atlas-plate">
+      <div id="atlas-map" aria-label="제주도 관광 지도" role="group">
+        <div class="atlas-geography">
+          <img class="atlas-relief" src="assets/jeju-relief.webp" width="1440" height="925" loading="lazy" alt="한라산을 중심으로 동서로 길게 펼쳐진 제주도의 지형">
+          <span class="map-type map-strait" aria-hidden="true">제주해협</span>
+          <span class="map-type map-seogwipo" aria-hidden="true">서귀포</span>
+          <div id="atlas-spots"></div>
+        </div>
+        <span class="atlas-north" aria-label="위쪽이 북쪽">북</span>
+        <div class="atlas-clouds" aria-hidden="true">
+          <img class="cloud-west" src="assets/atlas-cloud.webp" width="672" height="424" loading="lazy" alt="">
+          <img class="cloud-east" src="assets/atlas-cloud.webp" width="672" height="424" loading="lazy" alt="">
+          <img class="cloud-south" src="assets/atlas-cloud.webp" width="672" height="424" loading="lazy" alt="">
+        </div>
+        <span class="atlas-scale" aria-label="축척 10킬로미터">10 km</span>
+      </div>
+      <div id="atlas-detail" hidden>
+        <a class="atlas-back" href="#explore"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>전체 지도</a>
+        <div class="atlas-stage"><canvas id="atlas-model" width="880" height="520" role="img"></canvas></div>
+        <div class="atlas-turn"><button type="button" data-turn="-1" aria-label="왼쪽으로 돌리기">↶</button><span>돌려보기</span><button type="button" data-turn="1" aria-label="오른쪽으로 돌리기">↷</button></div>
+      </div>
+    </div>
+    <aside class="atlas-index" aria-labelledby="atlas-index-title">
+      <div class="atlas-index-heading">
+        <h2 id="atlas-index-title">장소 찾아보기</h2>
+        <button type="button" id="atlas-refresh" aria-label="추천 장소 새로고침" title="추천 장소 새로고침" aria-controls="atlas-places">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M20 10a8 8 0 0 0-13.7-3.4L4 9m0-5v5h5M4 14a8 8 0 0 0 13.7 3.4L20 15m0 5v-5h-5"/></svg>
+        </button>
+      </div>
+      <nav id="atlas-places" aria-label="제주 관광 장소"></nav>
+      <span class="visually-hidden" id="atlas-refresh-status" role="status"></span>
+    </aside>
+  </div>
+  <p class="atlas-credit"><span id="atlas-figure-caption">제주도 지형도</span><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener noreferrer">지형 자료 · Mapzen / USGS</a></p>
+</section>
 </main>
 <footer class="shell footer"><span><img src="fruit.svg" alt="">하나라봉</span><small>제주특별자치도 생활방언 자료를 바탕으로 만들었어요.</small></footer>
-<dialog id="dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="닫기" data-action="close"><svg class="icon"><use href="#close"/></svg></button><div id="dialog-content"></div></dialog>
+<dialog id="dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="닫기" data-action="close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button><div id="dialog-content"></div></dialog>
 <div class="toast" id="notice" role="status" hidden></div>
 <audio id="voice" preload="none"></audio>
+<audio id="quiz-music" src="assets/Jeju_Island_Breeze.mp3" loop preload="none"></audio>
 </body></html>

@@ -1,0 +1,1 @@
+../pocket-city/places/seongsan/prepare_overview.py

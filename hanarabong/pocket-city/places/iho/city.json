@@ -1,0 +1,35 @@
+{
+  "name": "이호테우 말등대",
+  "title": "이호테우 말등대",
+  "region": "제주 · 이호항",
+  "place": "안쪽 방파제의 빨간 말, 바깥 방파제의 하얀 말",
+  "timezone": "Asia/Seoul",
+  "promenades":[[[19,99],[-8,62],[-17,54]],[[41,-48],[25,-44],[-1,-32],[-17,-36]]],
+  "styles": {"default": {"facade":"plain","wall":"#e2d9c4","levels":1,"floor":2.8,"roof":"flat","flatRoof":"#909995","shop":"none","rooftop":"none","parapet":0.12}},
+  "palette": {"ground":"#d2c9b2","pavement":"#c6c3b7","road":"#969e9b","walk":"#d2cebd","grass":"#9ab679","water":"#60b5b9","slab":"#a59882","marking":"#f2eddb","kerb":"#aaa799","paving":"#c3bba7"},
+  "paving": {"style":"slabs","size":1.6},
+  "lamp": {"colour":"#576968","height":4.6,"head":"#ffedc2"},
+  "vehicles": {"kinds":["hatch","small"],"colours":["#f2efdf","#829caa","#727c80"],"plate":"#eeeeda"},
+  "people": {"clothes":["#ad4b39","#778e94","#e1c876","#58766c","#d5bbaa"],"umbrellas":["#bb6449","#597d84","#ddc272"]},
+  "seasonLabel": "날씨",
+  "seasons": [
+    {"id":"clear","label":"맑은 날","icon":"summer","boats":0.45,"crowd":0.24,"note":{"text":"이호항의 두 방파제에는 제주 조랑말을 본뜬 등대가 서 있어요.","source":"비짓제주","url":"https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019997"}},
+    {"id":"rain","label":"장맛비","icon":"spring","wet":true,"wx":"rain","umbrellas":0.84,"boats":0.2,"crowd":0.15,"note":{"text":"제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.","source":"기상청","url":"https://www.weather.go.kr/w/climate/statistics/region.do?area=9"}}
+  ],
+  "occasionLabel":"기본 풍경",
+  "occasions":[{"id":"festival","label":"이호테우축제","crowd":0.4,"boats":0.5,
+    "camera":{"yaw":-127,"pitch":32,"zoom":2.65,"x":-8,"y":4,"z":3},
+    "note":{"text":"이호테우해변에서는 축제 때 테우 노 젓기 대회가 열려요. 테우는 제주의 전통 뗏목이에요.","source":"이호동주민자치위원회","url":"https://iho.bo9jeong.co.kr/event01"}}],
+  "months":["clear","clear","clear","clear","clear","rain","rain","clear","clear","clear","clear","clear"],
+  "cameras":{"iso":{"yaw":-42,"pitch":29,"zoom":1.6,"x":-10,"y":4,"z":2},"bird":{"yaw":-94,"pitch":72,"zoom":0.95,"x":0,"y":0,"z":0}},
+  "views":[
+    {"id":"red","label":"빨간 말등대","camera":{"yaw":-108,"pitch":20,"zoom":7,"x":-21.82,"y":-36.97,"z":5.5}},
+    {"id":"white","label":"하얀 말등대","camera":{"yaw":-32,"pitch":21,"zoom":7,"x":-13.09,"y":49.03,"z":5.5}}
+  ],
+  "notes":[
+    {"title":"두 말등대의 모습","text":"공개된 치수는 높이 12m, 옆면 8m, 앞면 4m예요. 목과 주둥이의 경사, 등 난간과 등롱은 현장 사진을 참고해 그렸어요.","links":[{"label":"제주관광약자접근성안내센터","url":"https://easyjeju.net/pages.php?no=1053&p=tourist"},{"label":"제주관광공사 사진","url":"https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019997"}]},
+    {"title":"방파제의 배치","text":"해안선과 두 등대의 자리·방향은 공개 지도에 그려진 윤곽을 따랐어요. 방파제의 높낮이, 소파 블록과 난간의 간격은 사진을 보고 단순화했어요.","links":[{"label":"빨간 등대 평면","url":"https://www.openstreetmap.org/way/1513265602"},{"label":"하얀 등대 평면","url":"https://www.openstreetmap.org/way/1513265601"}]},
+    {"title":"축제의 테우","text":"이호테우해변의 노 젓기 대회를 항구로 옮겨 그렸어요. 테우 여덟 척과 부표를 도는 코스는 미니어처를 위해 구성했어요.","links":[{"label":"축제 프로그램","url":"https://iho.bo9jeong.co.kr/event01"},{"label":"노 젓기 현장 사진","url":"https://www.newsis.com/view/NISI20230730_0001328433"}]}
+  ],
+  "credits":[{"label":"Pocket City · April Zhu","url":"https://april-zhu.com/pocketcity"}]
+}

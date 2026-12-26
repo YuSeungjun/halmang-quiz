@@ -1,0 +1,19 @@
+{
+ "lat": 33.50218,
+ "lon": 126.45227,
+ "rotation": 0.0,
+ "size": 200.0,
+ "asked": {
+  "lat": 33.50218,
+  "lon": 126.45227
+ },
+ "moved_m": 0.0,
+ "famous_inside": [
+  "빨간 목마등대",
+  "하얀 목마등대"
+ ],
+ "famous_cut": [],
+ "keep_missing": [],
+ "place": "제주 이호항",
+ "osm_base": "2026-11-25T12:15:33Z"
+}

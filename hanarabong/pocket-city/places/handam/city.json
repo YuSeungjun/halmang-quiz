@@ -1,0 +1,191 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "name": "애월 한담 카페거리",
+  "title": "애월 한담 카페거리",
+  "region": "제주시 애월읍",
+  "isoLabel": "카페거리 전경",
+  "place": "카페 테라스 아래로 바닷가 산책길이 이어져요. 모퉁이를 돌면 검은 바위 사이로 바다가 보여요.",
+  "credits": [
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "카페 봄날 앞마당에는 노란 파라솔이 바다를 따라 줄지어 있어요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018337"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "sunset",
+      "label": "한담 노을",
+      "camera": {
+        "yaw": 8,
+        "pitch": 13.5,
+        "zoom": 2.68,
+        "x": -33,
+        "y": 14,
+        "z": 12
+      },
+      "note": {
+        "text": "한담 산책길에서는 서쪽 바다로 해가 지는 모습을 볼 수 있어요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020159"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "terrace",
+      "label": "바닷가 테라스",
+      "camera": {
+        "yaw": -116,
+        "pitch": 22,
+        "zoom": 3.25,
+        "x": -19,
+        "y": -5,
+        "z": 5.6
+      }
+    },
+    {
+      "id": "glass",
+      "label": "몽상드애월",
+      "camera": {
+        "yaw": -139,
+        "pitch": 22,
+        "zoom": 3.15,
+        "x": -38,
+        "y": 39,
+        "z": 7
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -133,
+      "pitch": 34,
+      "zoom": 1.1,
+      "x": -9,
+      "y": 2,
+      "z": 5
+    },
+    "bird": {
+      "yaw": -90,
+      "pitch": 70,
+      "zoom": 0.95,
+      "x": 0,
+      "y": 0,
+      "z": 3
+    }
+  },
+  "orbitAmount": 0.1,
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "지도와 현장 사진을 바탕으로 그렸어요. 식물과 사람, 건물의 세부 모습은 단순하게 표현했어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020159"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f3e9"><title>{{name}}</title>
+<style>
+:root {
+  --paper: #fffdf4;
+  --pine: #355748;
+  --basalt: #303c35;
+  --sage: #d5dfcb;
+  --citrus: #f6b65f;
+  color: var(--basalt);
+  background: #f9f6ec;
+  color-scheme: light;
+  font: 14px/1.45 JejuUI, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; display: flex; flex-direction: column; height: 100svh; min-height: 350px; }
+main { flex: 1; min-height: 0; display: grid; grid-template-rows: minmax(0,1fr) auto; }
+header { padding: 10px 18px; border-bottom: 1px solid var(--sage); }
+h1 { margin: 0; font-size: clamp(23px,3.5vw,32px); line-height: 1.25; letter-spacing: -.035em; }
+button { color: inherit; cursor: pointer; font: inherit; }
+button:focus-visible, a:focus-visible, canvas:focus-visible, .scene-option input:focus-visible + span {
+  outline: 3px solid #34718b; outline-offset: -3px;
+}
+a { color: var(--pine); text-underline-offset: 3px; }
+.stage { position: relative; isolation: isolate; overflow: hidden; background: #f5f2e6; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.stage canvas:active { cursor: grabbing; }
+
+.scene-tools { position: absolute; z-index: 1; top: 12px; right: 12px; display: flex; align-items: center; gap: 5px; }
+.scene-tools button { display: grid; place-items: center; border: 0; padding: 0; border-radius: 50%; }
+.scene-tools svg { width: 16px; height: 16px; display: block; }
+#play, .zoom-tools { box-shadow: 0 2px 5px #263c3029; }
+#play { width: 40px; height: 40px; background: var(--pine); color: var(--citrus); border: 1px solid #fffdf4b3; }
+#play svg { width: 18px; height: 18px; }
+#play:focus-visible { outline-color: var(--paper); }
+.zoom-tools { display: flex; align-items: center; height: 40px; padding: 2px; border-radius: 22px; border: 1px solid #bec8b5; background: var(--paper); }
+.zoom-tools button { width: 34px; height: 34px; background: transparent; color: var(--pine); }
+.zoom-tools output { min-width: 4.3ch; text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.zoom-tools button:disabled { opacity: .35; cursor: default; }
+@media (hover:hover) {
+  #play:hover { background: #273f35; }
+  .zoom-tools button:enabled:hover, .scene-option:hover input:not(:checked) + span { background: #e6ecdd; }
+  .vbtn:not([aria-pressed=true]):hover { border-color: #748872; background: #dae5d2; }
+}
+.scene-tools button:active:enabled { transform: scale(.94); }
+
+.compass, .scale { position: absolute; bottom: 12px; color: #314d43; pointer-events: none; }
+.compass { right: 15px; width: 32px; }
+.compass svg { display: block; width: 100%; }
+.scale { left: 15px; font: 11px ui-monospace,monospace; text-align: center; }
+.scale i { display: block; height: 4px; border: 1px solid currentColor; border-top: 0; }
+.loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); padding: 6px 12px; border-radius: 6px; background: var(--paper); white-space: nowrap; }
+
+body { --gutter: clamp(10px, 3.4vw, 24px); }
+.controls { border-top: 1px solid #bdc8b6; background: var(--paper); }
+.scene-bar {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr) auto; align-items: center;
+  gap: 7px 8px; padding: 10px var(--gutter); background: #f0f3e9; border-bottom: 1px solid #d7dfcd;
+}
+.control-label { font-size: 11px; font-weight: 700; color: #53654f; }
+.views { grid-column: 2 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.vbtn {
+  min-height: 34px; padding: 4px 7px; border: 1px solid #a6b59c; border-radius: 6px;
+  background: var(--paper); color: #344b3c; font-size: 12px; white-space: nowrap;
+}
+.vbtn[aria-pressed=true] { background: var(--pine); border-color: var(--pine); color: var(--paper); font-weight: 700; }
+.vbtn[aria-pressed=true]:focus-visible { outline-color: var(--citrus); }
+#landscapes {
+  justify-self: start; display: flex; flex-wrap: wrap; gap: 1px; min-width: 0; max-width: 100%;
+  padding: 2px; margin: 0; border: 1px solid #c5cbb9; border-radius: 8px; background: #fffdf5;
+}
+.scene-option { position: relative; cursor: pointer; }
+.scene-option input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; z-index: 1; opacity: 0; cursor: inherit; }
+.scene-option > span {
+  display: grid; place-items: center; min-height: 28px; padding: 3px 8px; border-radius: 5px;
+  color: #405944; font-size: 12px; white-space: nowrap;
+}
+.scene-option input:checked + span { background: #f0d296; color: #4b391e; font-weight: 700; }
+.scene-option input:focus-visible + span { outline-offset: 1px; }
+.hint-toggle {
+  grid-column: -2; justify-self: end; display: inline-flex; align-items: center; gap: 5px;
+  min-height: 32px; padding: 3px 0 3px 3px; border: 0; background: transparent; color: #475d4e; font-size: 11px;
+}
+.hint-toggle::after {
+  content: ''; width: 5px; height: 5px; margin: -3px 2px 0 0;
+  border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.hint-toggle[aria-expanded=true]::after { transform: rotate(225deg); margin-top: 3px; }
+.hint { display: none; margin: 0; padding: 6px var(--gutter); background: #f0f3e9; color: #475d4e; font-size: 12px; word-break: keep-all; }
+.controls:has(.hint-toggle[aria-expanded=true]) .hint { display: block; }
+.hint-touch { display: none; }
+.note {
+  margin: 0; padding: 11px var(--gutter) 9px; color: #303f34;
+  font-size: 15px; line-height: 1.6;
+  word-break: keep-all; overflow-wrap: anywhere; text-wrap: pretty;
+}
+.note a {
+  display: block; width: fit-content; max-width: 100%; margin-top: 4px; color: #516653;
+  font: 400 11px/1.5 JejuUI, sans-serif; letter-spacing: 0; text-decoration-color: #a4b59e;
+}
+.foot {
+  display: grid; grid-template-columns: auto minmax(0,1fr); align-items: baseline; gap: 10px;
+  padding: 6px var(--gutter); border-top: 1px solid #d8dece; background: #f5f5ec;
+  color: #586254; font-size: 10px; line-height: 1.5;
+}
+.foot .credits { text-align: right; text-wrap: balance; }
+.foot a { display: inline-block; color: inherit; text-decoration-color: #a8b09e; }
+.metric { font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media(max-width:600px) { header { padding: 5px 12px; } }
+@media(min-width:480px) {
+  .note { font-size: 16px; padding-block: 12px; }
+  .note a, .hint-toggle { font-size: 12px; }
+  .control-label, .vbtn, .scene-option > span { font-size: 13px; }
+  .vbtn { padding-inline: 9px; min-height: 36px; }
+  .scene-option > span { min-height: 30px; }
+  .foot { font-size: 11px; }
+}
+@media(min-width:760px) {
+  .scene-bar { grid-template-columns: auto auto auto auto 1fr; justify-content: start; column-gap: 9px; padding-block: 12px; }
+  .views { grid-column: auto; margin-inline-end: 12px; }
+}
+@media(max-width:355px) {
+  .scene-bar { column-gap: 5px; }
+  .views { gap: 3px; }
+  .vbtn { padding-inline: 5px; }
+}
+@media(pointer:coarse) {
+  .hint-mouse { display: none; }
+  .hint-touch { display: inline; }
+  #play, .zoom-tools { height: 44px; }
+  #play { width: 44px; }
+  .zoom-tools button { width: 40px; height: 40px; }
+}
+@media (max-width:600px), (pointer:coarse) and (max-width:900px) {
+  .scene-tools { top: 8px; right: 8px; gap: 6px; }
+  #play { width: 32px; height: 32px; }
+  #play svg { width: 14px; height: 14px; }
+  .zoom-tools { height: 32px; padding: 1px; }
+  .zoom-tools button { width: 28px; height: 28px; }
+  .zoom-tools svg { width: 13px; height: 13px; }
+  .zoom-tools output { font-size: 11px; }
+  .scene-tools button { position: relative; }
+  .scene-tools button::after {
+    content: ''; position: absolute; inset-inline: -4px; top: 50%;
+    height: 44px; transform: translateY(-50%);
+  }
+}
+</style></head><body>
+<header hidden><h1>{{name}}</h1></header>
+<main>
+<div class="sr"><div class="stamp-line"><span></span><i class="flag"></i></div><p class="location"></p><span class="coords">위치</span><div id="status"><i></i><span></span></div></div>
+<div class="stage" id="stage">
+  <canvas id="fig" tabindex="0"></canvas>
+  <div class="scene-tools" role="group" aria-label="재생 및 확대 조절">
+    <button id="play" type="button"></button>
+    <div class="zoom-tools">
+      <button id="zOut" type="button" aria-label="축소"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <output id="zoom" aria-label="확대율" aria-live="off">100%</output>
+      <button id="zIn" type="button" aria-label="확대"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+  <div class="compass" aria-label="북쪽"><svg viewBox="0 0 68 70" aria-hidden="true"><text x="34" y="14" text-anchor="middle" font-size="17" fill="currentColor">N</text><g id="needle"><path d="M34 18 42 50 34 45Z" fill="#40594b"/><path d="M34 18 26 50 34 45Z" fill="#9eab95"/></g></svg></div>
+  <span class="scale"><span id="scaleMeters">20 m</span><i id="scaleLine"></i></span><div class="loading" id="loading" role="status">풍경을 그리는 중…</div>
+</div>
+<section class="controls" aria-label="풍경 조절"><div class="scene-bar">
+  <span class="control-label" aria-hidden="true">시점</span>
+  <div class="views" id="views" role="group" aria-label="시점"></div>
+  <span class="control-label" id="landscape-label" aria-hidden="true">풍경</span>
+  <fieldset id="landscapes" aria-label="풍경 선택"></fieldset>
+  <button class="hint-toggle" type="button" id="hint-toggle" aria-controls="hint" aria-expanded="false">조작법</button>
+  <template id="landscape-option"><label class="scene-option"><input type="radio" name="landscape"><span class="landscape-label"></span></label></template>
+</div>
+<p class="hint" id="hint"><span class="hint-mouse">미니어처를 마우스로 끌어 돌려 보세요. 휠을 굴리면 크기가 바뀌어요.</span><span class="hint-touch">손가락으로 밀어 미니어처를 돌려 보세요. 두 손가락을 벌리면 커지고 오므리면 작아져요.</span></p>
+<p class="note" id="note" aria-live="polite"></p></section>
+<select id="view" hidden aria-label="시점"></select><span id="viewName" hidden></span>
+<div class="field-key" hidden><button id="keyToggle"></button><div id="keyBody"></div></div>
+</main>
+<footer class="foot"><div class="metric">지도 범위</div><div class="credits"></div></footer>
+<!-- POCKET_CITY -->
+</body></html>

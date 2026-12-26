@@ -1,0 +1,191 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "name": "한림공원",
+  "title": "한림공원",
+  "region": "제주시 한림읍",
+  "isoLabel": "공원 전경",
+  "place": "나무 그늘에 난 돌계단을 따라 쌍용굴 입구로 내려가요. 정원 안쪽에는 수국동산이 있어요.",
+  "credits": [
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "굴 안쪽은 두 갈래예요. 용 두 마리가 빠져나간 모습 같다고 해서 쌍용굴이라는 이름이 붙었어요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500405"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "hydrangea",
+      "label": "수국축제",
+      "camera": {
+        "yaw": -55,
+        "pitch": 22,
+        "zoom": 4.5,
+        "x": 55,
+        "y": 37,
+        "z": 3.0
+      },
+      "note": {
+        "text": "초여름이면 수국동산 산책길 양옆에 파란색, 보라색, 흰색 수국이 피어요.",
+        "source": "한림공원",
+        "url": "https://hallimpark.com/flower6"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "cave",
+      "label": "쌍용굴 입구",
+      "camera": {
+        "yaw": -100,
+        "pitch": 35,
+        "zoom": 6.8,
+        "x": -51,
+        "y": -42.5,
+        "z": 0.3
+      }
+    },
+    {
+      "id": "garden",
+      "label": "수국동산",
+      "camera": {
+        "yaw": -58,
+        "pitch": 25,
+        "zoom": 3.15,
+        "x": 54,
+        "y": 39,
+        "z": 3.3
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -104,
+      "pitch": 34,
+      "zoom": 1.11,
+      "x": -2,
+      "y": -1,
+      "z": 3
+    },
+    "bird": {
+      "yaw": -90,
+      "pitch": 71,
+      "zoom": 0.94,
+      "x": 0,
+      "y": 0,
+      "z": 2
+    }
+  },
+  "orbitAmount": 0.1,
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "지도와 현장 사진을 바탕으로 그렸어요. 식물과 사람, 건물의 세부 모습은 단순하게 표현했어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500690"
+        }
+      ]
+    }
+  ]
+}

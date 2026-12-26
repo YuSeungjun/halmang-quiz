@@ -1,0 +1,35 @@
+.music-control {
+  --music-color: #536a48;
+  display: flex; align-items: center; gap: 3px; width: max-content;
+  color: var(--music-color); line-height: 1.55;
+}
+.music-control .icon {
+  width: 16px; height: 16px; fill: none; stroke: currentColor;
+  stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+}
+#music-mute {
+  display: grid; align-items: center; justify-items: end; width: 44px; height: 44px;
+  padding: 0 2px 0 0; border: 0; border-radius: 5px; background: none; color: inherit;
+}
+#music-mute:hover:enabled .icon { color: #30362c; }
+#music-mute:focus-visible { outline: 3px solid #326e90; outline-offset: 4px; }
+#music-mute[aria-pressed="false"] .mute-slash { visibility: hidden; }
+#music-mute:disabled { color: #6f7063; opacity: 1; cursor: default; }
+#music-level { min-width: 4ch; font-size: 13px; font-variant-numeric: tabular-nums; }
+#music-volume { width: 82px; height: 44px; margin: 0; cursor: pointer; accent-color: var(--music-color); }
+#music-volume:focus-visible { outline: 3px solid #326e90; outline-offset: 2px; border-radius: 4px; }
+#music-volume:disabled { cursor: default; filter: grayscale(1); opacity: .55; }
+@media (forced-colors: none) {
+  #music-volume {
+    appearance: none;
+    background: linear-gradient(to right, var(--music-color) var(--level, 25%), #a4ab98 var(--level, 25%))
+                center / calc(100% - 16px) 3px no-repeat;
+  }
+  #music-volume::-webkit-slider-thumb {
+    appearance: none; width: 23px; height: 23px; border: 0; background: url('fruit.svg') center / contain no-repeat;
+  }
+  #music-volume::-moz-range-thumb {
+    width: 23px; height: 23px; border: 0; background: url('fruit.svg') center / contain no-repeat;
+  }
+  #music-volume::-moz-range-track { background: transparent; }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "한라산",
+  "title": "한라산",
+  "region": "한라산국립공원",
+  "place": "모형을 한 바퀴 돌려 보세요. ‘정상에서’를 누르면 정상석 너머로 백록담이 보여요.",
+  "timezone": "Asia/Seoul",
+  "styles": {"default": {"facade": "plain", "shop": "none"}},
+  "isoLabel": "백록담 전경",
+  "extentLabel": "1,000 × 1,000 m",
+  "cameras": {
+    "iso": {"yaw": -66, "pitch": 37, "zoom": 0.174, "x": 0, "y": 0, "z": 43},
+    "bird": {"yaw": -90, "pitch": 90, "zoom": 0.150, "x": 0, "y": 0, "z": 160}
+  },
+  "views": [
+    {"id": "summit", "label": "정상에서", "camera": {"yaw": -15, "pitch": 12, "zoom": 0.72, "x": 275, "y": -70, "z": 250}}
+  ],
+  "eyeView": "summit",
+  "keepLandscapeView": true,
+  "maxZoom": 3.2,
+  "orbitAmount": 0.09,
+  "seasons": [
+    {"id": "clear", "label": "기본 풍경", "note": {"text": "분화구는 동서로 길쭉해요. 초록빛 비탈 아래에 물이 고여 있어요.", "source": "제주관광공사", "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019970"}}
+  ],
+  "occasions": [
+    {"id": "winter", "label": "눈 덮인 백록담", "snow": true, "coats": true, "note": {"text": "눈이 쌓이면 백록담 가장자리가 또렷해져요. 하얀 능선 곳곳에 바위가 거뭇하게 드러나요.", "source": "제주관광공사", "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019970"}}
+  ],
+  "credits": [
+    {"label": "지형 · Mapzen / USGS", "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"},
+    {"label": "Pocket City · April Zhu", "url": "https://april-zhu.com/pocketcity"}
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "timezone": "Asia/Seoul",
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "credits": [
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "seasonLabel": "날씨",
+  "occasionLabel": "기본 풍경",
+  "name": "관덕정",
+  "title": "관덕정",
+  "region": "제주시 삼도이동",
+  "place": "관덕정 광장과 제주목 관아",
+  "isoLabel": "관아 전경",
+  "palette": {
+    "ground": "#d0c6ae",
+    "pavement": "#c6c3b7",
+    "road": "#969b97",
+    "walk": "#d5cdbb",
+    "grass": "#93ac6f",
+    "water": "#60b5b9",
+    "slab": "#b3a492",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "styles": {
+    "default": {
+      "facade": "stucco",
+      "levels": 2,
+      "floor": 2.95,
+      "shop": "poi",
+      "roof": "flat",
+      "wall": [
+        "#e4d8bd",
+        "#d5c5ad",
+        "#e0ddd0"
+      ],
+      "flatRoof": [
+        "#939b95",
+        "#a9ada8",
+        "#7d9a91"
+      ],
+      "rooftop": "none",
+      "parapet": 0.18
+    },
+    "rules": [
+      {
+        "if": {
+          "type": "roof"
+        },
+        "set": {
+          "facade": "plain",
+          "height": 1.5,
+          "roof": "flat",
+          "flatRoof": "#626865",
+          "wall": "#aaa18a",
+          "shop": "none",
+          "parapet": 0
+        }
+      }
+    ]
+  },
+  "trees": {
+    "default": {
+      "style": 3,
+      "colours": [
+        "#82a25c",
+        "#89ac69",
+        "#72945b"
+      ],
+      "height": 6.2
+    },
+    "rules": [
+      {
+        "match": "Conifer|Pinus",
+        "style": 5,
+        "evergreen": true
+      }
+    ]
+  },
+  "views": [
+    {
+      "id": "pavilion",
+      "label": "관덕정 마루",
+      "camera": {
+        "yaw": 12,
+        "pitch": 11,
+        "zoom": 5.7,
+        "x": -26.28,
+        "y": -27.82,
+        "z": 3.7
+      }
+    },
+    {
+      "id": "gate",
+      "label": "관아 외대문",
+      "camera": {
+        "yaw": -30,
+        "pitch": 23,
+        "zoom": 6.1,
+        "x": 16.44,
+        "y": -22.78,
+        "z": 3.5
+      }
+    }
+  ],
+  "notes": [
+    {
+      "title": "관덕정과 관아",
+      "text": "지도에 기록된 건물 윤곽을 따라 배치하고 처마와 단청의 비례는 사진을 보고 그렸어요.",
+      "links": [
+        {
+          "label": "국가유산청",
+          "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1123903220000&ctptUid=13898859669250200299"
+        }
+      ]
+    }
+  ],
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "맑은 날",
+      "icon": "summer",
+      "crowd": 0.39,
+      "note": {
+        "text": "관덕정은 앞면 다섯 칸, 옆면 네 칸이에요. 사방이 트여 있어 기둥 너머 광장이 보여요.",
+        "source": "국가유산청",
+        "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1123903220000&ctptUid=13898859669250200299"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.2,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "ipchun",
+      "label": "탐라국 입춘굿",
+      "crowd": 0.72,
+      "camera": {
+        "yaw": -12,
+        "pitch": 22,
+        "zoom": 5.7,
+        "x": -12,
+        "y": -30,
+        "z": 2.4
+      },
+      "note": {
+        "text": "입춘굿 때는 관덕정 앞에서 나무로 만든 소 ‘낭쉐’를 끌고 성안 거리를 도는 놀이를 해요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000014060&menuId=DOM_700000000010831"
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -9,
+      "pitch": 26,
+      "zoom": 2.85,
+      "x": -13,
+      "y": -22,
+      "z": 3.2
+    },
+    "bird": {
+      "yaw": -88,
+      "pitch": 71,
+      "zoom": 1.0,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}

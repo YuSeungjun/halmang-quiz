@@ -4,8 +4,10 @@ import re
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parent
+if __package__:
+    from .paths import APP_ROOT as HERE, PROJECT_ROOT as PROJECT
+else:
+    from paths import APP_ROOT as HERE, PROJECT_ROOT as PROJECT
 sys.path.insert(0, str(PROJECT / 'test'))
 from server import CATALOG, QuestionLab, read_json, read_state  # noqa: E402
 from choice_review import meanings  # noqa: E402

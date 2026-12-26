@@ -1,0 +1,195 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "name": "협재해수욕장",
+  "title": "협재해수욕장",
+  "region": "제주시 한림읍",
+  "isoLabel": "해변 전경",
+  "place": "검은 바위 사이에 흰 모래밭이 있어요. 바다 건너 보이는 섬이 비양도예요.",
+  "credits": [
+    {
+      "label": "지형 · Mapzen / USGS",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    },
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "협재의 흰 모래에는 잘게 부서진 조개껍데기가 섞여 있어요. 물이 빠지면 모래밭이 길게 드러나요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "summer",
+      "label": "여름 해수욕장",
+      "camera": {
+        "yaw": -60,
+        "pitch": 30,
+        "zoom": 2.01,
+        "x": -20,
+        "y": -31,
+        "z": 3
+      },
+      "note": {
+        "text": "여름이면 모래밭에 파라솔이 늘어서요. 물이 얕은 곳에선 사람들이 물놀이를 해요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "island",
+      "label": "비양도 바라보기",
+      "camera": {
+        "yaw": -52,
+        "pitch": 13.5,
+        "zoom": 2.85,
+        "x": -17,
+        "y": 31,
+        "z": 14
+      }
+    },
+    {
+      "id": "lava",
+      "label": "바닷가 현무암",
+      "camera": {
+        "yaw": -147,
+        "pitch": 25,
+        "zoom": 2.84,
+        "x": -33,
+        "y": 18,
+        "z": 1.9
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -53,
+      "pitch": 19,
+      "zoom": 1.8,
+      "x": -12,
+      "y": 10,
+      "z": 22
+    },
+    "bird": {
+      "yaw": -95,
+      "pitch": 71,
+      "zoom": 0.96,
+      "x": 0,
+      "y": 0,
+      "z": 1
+    }
+  },
+  "orbitAmount": 0.1,
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "지도와 현장 사진을 바탕으로 그렸어요. 식물과 사람, 건물의 세부 모습은 단순하게 표현했어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697"
+        }
+      ]
+    }
+  ]
+}

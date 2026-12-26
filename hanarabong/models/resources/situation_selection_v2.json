@@ -1,0 +1,457 @@
+{
+  "manifest_sha256": "4d3eb4b5028928a397be22b97a1ca3169946e4dc94db2bbf27c39007b757fe31",
+  "train": {
+    "talk_set2_collectorjj64_speakerjj383_speakerjj384_1_0_117": [
+      5,
+      15,
+      20,
+      21
+    ],
+    "talk_set1_collectorjj87_speakerjj1120_speakerjj1121_15_0_197": [
+      5,
+      8,
+      12,
+      17
+    ],
+    "talk_set1_collectorjj86_speakerjj721_speakerjj722_18_1_109": [
+      2,
+      9,
+      10,
+      11
+    ],
+    "talk_set2_collectorjj64_speakerjj360_speakerjj361_15_0_125": [
+      2,
+      6,
+      11,
+      16
+    ],
+    "talk_set3_collectorjj14_speakerjj57_speakerjj58_3_0_163": [
+      8,
+      9,
+      12,
+      15
+    ],
+    "talk_set3_collectorjj83_speakerjj600_speakerjj601_1_0_59": [
+      4,
+      5,
+      6,
+      9
+    ],
+    "talk_set3_collectorjj36_speakerjj422_speakerjj423_4_0_127": [
+      1,
+      3,
+      6,
+      10
+    ],
+    "talk_set3_collectorjj86_speakerjj640_speakerjj641_5_0_123": [
+      2,
+      4,
+      8,
+      9
+    ],
+    "talk_set3_collectorjj58_speakerjj220_speakerjj221_9_0_35": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "talk_set2_collectorjj87_speakerjj1128_speakerjj1129_5_3_69": [
+      1,
+      3,
+      6,
+      11
+    ],
+    "talk_set2_collectorjj87_speakerjj744_speakerjj745_3_1_73": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "talk_set1_collectorjj87_speakerjj613_speakerjj614_5_0_58": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "talk_set3_collectorjj36_speakerjj281_speakerjj282_6_0_95": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "talk_set2_collectorjj79_speakerjj556_speakerjj557_2_1_117": [
+      2,
+      3,
+      7,
+      12
+    ],
+    "talk_set3_collectorjj83_speakerjj663_speakerjj664_3_0_167": [
+      1,
+      8,
+      10,
+      18
+    ],
+    "talk_set2_collectorjj87_speakerjj791_speakerjj792_7_2_118": [
+      1,
+      6,
+      7,
+      9
+    ],
+    "talk_set2_collectorjj83_speakerjj562_speakerjj563_1_0_80": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "talk_set3_collectorjj36_speakerjj478_speakerjj479_1_0_103": [
+      1,
+      3,
+      7,
+      9
+    ],
+    "talk_set3_collectorjj86_speakerjj755_speakerjj756_4_0_121": [
+      2,
+      3,
+      4,
+      12
+    ],
+    "talk_set2_collectorjj78_speakerjj581_speakerjj582_7_1_115": [
+      3,
+      6,
+      9,
+      10
+    ],
+    "talk_set3_collectorjj86_speakerjj771_speakerjj772_5_0_127": [
+      4,
+      9,
+      11,
+      15
+    ],
+    "talk_set2_collectorjj83_speakerjj517_speakerjj518_1_0_73": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "talk_set1_collectorjj86_speakerjj740_speakerjj741_1_2_99": [
+      3,
+      4,
+      6,
+      8
+    ],
+    "talk_set2_collectorjj43_speakerjj218_speakerjj219_9_0_39": [
+      2,
+      5,
+      7,
+      9
+    ],
+    "talk_set1_collectorjj87_speakerjj705_speakerjj706_13_0_102": [
+      1,
+      4,
+      5,
+      8
+    ],
+    "talk_set3_collectorjj36_speakerjj349_speakerjj350_1_0_107": [
+      3,
+      4,
+      9,
+      12
+    ],
+    "talk_set2_collectorjj43_speakerjj287_speakerjj288_2_0_36": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "talk_set2_collectorjj87_speakerjj777_speakerjj778_1_1_120": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "talk_set3_collectorjj36_speakerjj353_speakerjj354_7_0_107": [
+      1,
+      3,
+      6,
+      9
+    ],
+    "talk_set3_collectorjj58_speakerjj398_speakerjj399_19_0_34": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "talk_set1_collectorjj86_speakerjj795_speakerjj796_17_0_119": [
+      6,
+      9,
+      12,
+      15
+    ],
+    "talk_set3_collectorjj58_speakerjj314_speakerjj315_9_0_77": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "talk_set3_collectorjj79_speakerjj766_speakerjj767_2_2_113": [
+      2,
+      3,
+      5,
+      9
+    ],
+    "talk_set3_collectorjj43_speakerjj195_speakerjj196_7_0_41": [
+      4,
+      6,
+      8,
+      9
+    ],
+    "talk_set2_collectorjj86_speakerjj711_speakerjj712_17_1_132": [
+      2,
+      7,
+      9,
+      21
+    ],
+    "talk_set3_collectorjj58_speakerjj345_speakerjj346_7_0_42": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "talk_set2_collectorjj83_speakerjj529_speakerjj530_3_0_201": [
+      6,
+      8,
+      11,
+      12
+    ],
+    "talk_set1_collectorjj87_speakerjj757_speakerjj758_10_1_2_102": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "talk_set2_collectorjj87_speakerjj1134_speakerjj1135_9_3_75": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "talk_set2_collectorjj87_speakerjj1132_speakerjj1133_13_0_111": [
+      1,
+      2,
+      6,
+      8
+    ]
+  },
+  "evaluation": {
+    "talk_set1_collectorjj64_speakerjj385_speakerjj386_2_0_84": [
+      1,
+      3,
+      15,
+      16
+    ],
+    "talk_set1_collectorjj71_speakerjj461_speakerjj462_6_0_30": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "talk_set1_collectorjj36_speakerjj323_speakerjj324_7_0_85": [
+      1,
+      6,
+      9,
+      14
+    ],
+    "talk_set1_collectorjj71_speakerjj492_speakerjj493_0_2_47": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "talk_set1_collectorjj78_speakerjj731_speakerjj732_16_0_0_122": [
+      1,
+      9,
+      10,
+      12
+    ],
+    "talk_set1_collectorjj64_speakerjj368_speakerjj369_3_0_99": [
+      7,
+      13,
+      16,
+      18
+    ],
+    "talk_set1_collectorjj67_speakerjj357_speakerjj358_8_0_91": [
+      3,
+      4,
+      7,
+      9
+    ],
+    "talk_set1_collectorjj78_speakerjj667_speakerjj668_4_1_129": [
+      3,
+      4,
+      11,
+      15
+    ],
+    "talk_set1_collectorjj36_speakerjj376_speakerjj377_14_0_76": [
+      3,
+      7,
+      10,
+      13
+    ],
+    "talk_set1_collectorjj67_speakerjj381_speakerjj382_12_0_101": [
+      5,
+      6,
+      8,
+      11
+    ]
+  },
+  "supplement": {
+    "전달 부탁": [
+      "dc6820ae3ed4137021e411032fa09b0f0ca5c610ccade905cb31b15e12b775f2",
+      "1a55c989aa25bbd430bc62dfdbce788c5027c42fd7f5870ad84596ef190d09b5",
+      "f587eb99e2402b04d2b61a653d3bfcef101187f49d6c50a2904355c6ab593ca5",
+      "da807e92fdc240c78195fd1440e1072c980f73244ee80d82e22cd0f5f78c216d",
+      "479164f47eaced06983067d9faf486e883d7b6f99374837386d028f41b81e781"
+    ],
+    "직접 부탁": [
+      "b8c4a218237c65f0927636f44568675ae1fd7bd93fc014b360638d245eefc4bd",
+      "0cabd0dae5213e89dace4a6e6740d7693970aef7ce3995a35a8f7e7b877bee39",
+      "9046113dfb0cec2eb1387cd01d0bb93363bc89f9d4958ad6cab5bb9bdb8e9655",
+      "9d95aa2b9267e1ddd7a6870f8b0dea63103c9bcce022874bcd54994421f73a8f",
+      "396aa0aefbdb355f97c0d8b8094fb1d5fb3f198f8eea77549abd35f3365c4ad2",
+      "71447fd9ff6885a919ac0450169bb8480019964c836aa09342fd82f3a84f924e",
+      "11882d9be762343804596f69d3b44450cd232d42e9e3944990fc8365743ad1d8",
+      "b49f3f33c4b5e892ceb34d73a466c58ae7bfe3e6a4fd8fc18d8d2c75dd9954c7",
+      "a8add6f619eb5447351cd5a658704709aac5cd5eefb97710c2d59039fba65954",
+      "615f296baba7409fe5103af9912e3395c7bd31b2f86f1f0d49e496d67474ec9d",
+      "dbe280e5177dc6bd01a346aec2c4484164985e5f64ddfd61b08b1a20ac6ba5b9",
+      "8732147c360241846d08c928dc69ecb41f2931bb811d84c2cb3ecdfa31d736d5",
+      "54134acd38a08cf445d3a0ca27d2a8919dd626f39a45271e9906e978b7011a81",
+      "a5c7c5975a2888bab877d677a259da9bed19583f7a2e16f2457890f32d99bbb6",
+      "3fd153fd0e004519e41415aefed4c535b649869bb46549d8f626fd732555cbaa",
+      "d965a0a544a7f4cf411d862e73516e54d39842e826d1dd72bcc7f171e3156151",
+      "6593b725b1a487432ee36277bacedc31271afa34913d947bfe8a950465a78ff7",
+      "2af202834ce7f1cfae391ef3835f9f83d71fd670f6fc9635a2bde3daec3dcb5c",
+      "ae3ecf1c002ce484d498164f67cdc7aabf5b28b5659e9186f1a59ffcbf8cb501",
+      "8c1e04d1ee86a3e7cd20e33c2562969295b90a46fdefe6a1b2c392d25d9aa1d1"
+    ],
+    "의도 조건": [
+      "9bd29c4b7c35f0a8ab692d1dde53537674f022ffd3f1a6c8ed1c937ca336d2ce",
+      "b78fb8d0d03edf7463ea025a916a1ed8a668999bf016118e1df0cd6511d6a0b7",
+      "92ede1f26ee9ef07d7eae12f39b5298148cee5b9e0ec60f63fede463b1bb7c0b",
+      "1602e0ac6991ae2da79c1869a92a84e362a839bd77c8f1ba9640e8a4ca2d9fc0",
+      "c40f53148f9c4f89c4f83f413b25deb577eb7e66b647f14d26598188ac435042",
+      "7e5ed234a26754faba36be5ef6b95cca9ff3e26f5fed2e8f13d422b8f51f07fb",
+      "a5503785f36fac71cb3ba98afb9dce64102d1c2c4bc5a03453deda53d10175b0",
+      "e0ab75995b7c07cba2d67f29425664a8e3e248217cf5a0ee5babd111ae96d024",
+      "13a5d072c3f92231a9e17e7402150310edebd4f7e6a12f16db60f2f43e8324b1",
+      "a222c0705c6662ca8e6d3231094e2d37c96985091c52c5a85f262d3bcbe4dd37",
+      "fc9fa8f1f86563949dca5d576f10865800637fba4b0a56179ee00ffc83e9ae82",
+      "51e395d9611f03b96df187a0c023ac91534a03c011eaab50fe8898a37efbc13b",
+      "89b7b24cfb3fedf15391e9a79313e9b6a1cf6d369f0d4bdb00b7f7f3be1ecdc1",
+      "305eb6da10622a3a35ca3c8f60013fbf6ab1bf104061bbfcad9b1478c4466229",
+      "83de87f762e14dc0229ba8df034a8e4c92782e63115cdf8d31fe41a71353251b",
+      "28c1f2c884a6d8d81cb33858abd7dff3fb7fe16bb4bb72e2ec9624925b58a9d0",
+      "ff1884ec8a1992fed99b2b06420f147ea27780bea1eea05987c3f08beaa52597",
+      "9697c549966a0e15212b3ea17077c8a3c5fc23149ea8faefae52f3b2f434f60e",
+      "0b18eb7d3e0d48249643028a79da670f2fe63d2116a70fe914406a8ee8d9d267",
+      "9d317a4cfa007d7f7369d146f2e43cb7fbfdfba9314fb5c0e14da8e6063fe532"
+    ],
+    "과거 진술": [
+      "0945823ecee084b4ac224bd0c6d4d8d9790be55f43673f1f2df366d6ab0770d5",
+      "aeb9cada4e5d09b3e7f76dddfa7d1fe6b163b42ac124f9aa11312b09094ce67a",
+      "a0a41cfe3591a871234155e5ec63aadf7543f0b3d5a60123c6966075e1ba4d12",
+      "f46147c827943a3cf38d2d6b64b0c8641e825bf27a56085c5876a91a83b7f3f2",
+      "db72b2dbda592b02b6b8f692444b410bb478383c4a9b3a583eb6b2fc8bef1d37",
+      "7891a14f25500ae0b50c550ec383b5702ba1e6e884f84a1b9ccb4853b017bf4a",
+      "e072c7cb1c017f69b6191b0702b6cd1fd56513485060162d37b4ad6c063db85b",
+      "73a512d7ba6f16491cf6ec33c5399e11adcac9cca87cd7654557c1f70e8511b6",
+      "e2093c1a54d4cb39edb791b45a77b99630a7e73a590c4da6c41b8d168c4d94be",
+      "70bb26270b342506bbc8de80ac68d084415940dedfe16433175f6420f2db2b41",
+      "c211762753b8d6b6b86cdeac92aca094e7dc5b46a89d49c7d0e0f9ceed6c3583",
+      "0244c381693d479e370242103f2763b1220e863ef7f4fd2ef8677a66eab99bcf",
+      "7f609109c1c0abfe973546d2cf0b6aef41d0c917317cc3b6c487117a45b8b2ff",
+      "e45c31a1d5f49e67e6b4d735bc5500c337ba8df5a572a2f672c0c036f1dc88c1",
+      "958f92a216d4705458cc9bed7e700fd6a8b030fb3343e9705ea4a3ca8bc72843",
+      "3f04ceac00895e53c66370a35dde7f0d8a1bd9c0f4355fc1b3301ccef6d25bc0",
+      "baec931f07284565614c117e501adb2b3ce4bcacfbce21abdfb3ed9a01ea92c1",
+      "6442435b45bfcc68819c1fecae6a7e739ed1ef2f0690563893384b4d1dedef57",
+      "64473996f72d027119d4421a717472a1a89d7ba573b32028189d02239f9f791c",
+      "8ca96c9f29e9b8eb72a7ef073a6badf0b912161b54c10618b90b9b575663d500"
+    ],
+    "단정·의무": [
+      "cfdb07e7a98224d16c9b47235427c3fdbecd98625dfd3ca1d28b3ae61e56c3d3",
+      "9367c37aa445c8a09b82fe47ca2de40464219b0e0157e6eff286f79408b4d298",
+      "b7558e5507465aa263622b8e66b06b2ab732f0f3d6d02081d1deaee6d056b5e4",
+      "e1bdaed3d7673c6a09729dc086d7d9d44959a82da5384ff274fc165a448af00e",
+      "d688361ec75d33da806eeff7845c28c8f77ca777c8c0ff3ac9a97ebc312be69a",
+      "b416ba93b5b7b5094f95e28831253ab11b4b11a74070fa4350dcd2fbcaee0e0d",
+      "aef62d74fc24a0b9a2f2e1bfec66f2b9b54ab451ad575adee0e665d0fbfcf8f3",
+      "e3f444ae5236e16533c177ee8b0b7b74eb83e18c06d7e2141a895a00dd23c9e7",
+      "ffbdb0185100ec84d634588afa986b089b9475bd7408f7f7fd07544a8abee71f",
+      "ddabcb8bf324459ab7e82330bc5e368effbbf19f2fc9d6bc0426d4a24aefc452",
+      "717188d35643235bb566a9a1b51f93b193efe1f0e9252693bb389470f8fd7eab",
+      "367d16a35093bb3c8d0c923d2b7d7f29dd06eec5bcc8d1b2d5942e7aacd72775",
+      "674b3c710c2ed12154d5f9c4f28024d44a09f2a3bd22ad6a586325d52f791135",
+      "87ee22af17d1506e110424870c16ae08e9fe51bd46be75c575c48446c84ebbdb",
+      "b1760274afa67c5dca7adbfa4bc72d1de4d87add304c399c9688c4af7a577110",
+      "9a6b75043f13d24e21ccf663cfc6d63404139bfbef208b90ac8c9397a81dea5b",
+      "aeabb26c4261ed9e72b64676abdad11d889333945ff4c860cfe86e8cbe10ca5c",
+      "1f1c0aa74ad54362a8022601618b8c5a4d8dae1ca6819d8901291592863e2169",
+      "23c3863bf37a6e685dbae808beee31684679ea3070eb94934fc4820457fb5747",
+      "0885cce38a603f73acbf9ffdf745231dfd37fedea2513c0a6ea95474a662df27"
+    ],
+    "추측": [
+      "7d7c6055ca2a7d6a287199d5cfe92a06ff888e14af26ad04fa884dc6da6db803",
+      "8f27a7252f94432620a033bc0437430bc9c265e6789842b8a71d3d6beb68cdd5",
+      "4eb4114f17f0c7a4adc4842b1581fbbecccbf70b3588ac14db61acabcd2826ac",
+      "5080d5e85df276639ca325eba429cee3a42d713655f7fc5a1ffd794ed972e7be",
+      "37f5b823bcd2b67b9e2b4a9c0c5b954bb2bd9e277dcd9c9ff382c96a3d579831",
+      "05fde9410eabc1f81e936ea5937e6b2871835f62f72e84bb95853b00862c2071",
+      "2a11b9e3e17889e40d7fef170a9162e258b34ba6cf7c5d3c95d547f9c1a974a6",
+      "16549f4a39caff56a0c0453fbb7d14435bc459b70a70a140066519dfe9c7a713",
+      "59e2907a43c46482a5790ec4a9c5edb0b18fbc7223a13cc391a481a83a0f01b6",
+      "ec04721fbd3923e7b45d50a2d7fa078729af340b070db5b013f1cda36593e75b",
+      "0e3d62169a5a67667250c81a2480c93748d49a4330b71ab129c30dc53027daa0",
+      "e22421450d7c4ba3d4f99601420833530ded938ea1eb6bccea849d1cd9c1b01c",
+      "171101aac43ee55d6cbb271a618b35616efc74ceb91c894afdb7e54f3288c168",
+      "a96d2cf4cfa541486fe4431d514eaee227c73e6d6939bbba242d679607b92d94",
+      "952325dd4d8f87390f12a9a04a9f2cddc687a110db186f2b44d7b368c1174fa0",
+      "4a69e9577f4f73d402154289573edd30f0da21d742bbb6b055748b0aef749a4a",
+      "4a6b27580ad6093e6625297e1010d517f96e6589e90679875f37a9a68a6dfab9",
+      "07d7034fa3d6e4f7ad28bb50c4dcdc199ae7ab3bbaa31b42167c55103802df8d",
+      "87c61af6cf70eee31a04973cf1c4132cf7e1a7a6ffb796bc642977f42c41069b",
+      "c13eefac75939a61e4dcb15ca07aa298c06a5c3a3b4ef64e0fdf5c3ab7758df8"
+    ],
+    "제안·의향": [
+      "7f1194b7e2ea9c8b3517b6f208ac869a4f2d1a5ef0dc40937a365aa3d283f61f",
+      "3ecde76f729139f91869a5af79539ba6f496d93eb0003b35629ad1351fb965a2",
+      "9a5818a49ed279ddc68fa67fa6d77c5f3bfd9e6213214c987cc1ef8bb828c4a8",
+      "43e8f8ecfc09ae2165d26b763cf38a2f4288f2156d711601d6b16edfea378483",
+      "641a9d02ab0522fd3c86521ea4b1501b3a462da56609cf4e9c7711b77b0ad8c3",
+      "a71bf4dff67d24cd20b8d05390a067d89497409e7f5809626f9b0e9cddb6d103",
+      "73c8eebb3368f56243f13c52785b32266730fbab0b26348424edcc650b11316e"
+    ],
+    "이유": [
+      "58d25f593e45a8f51ffc996b871115c99fa86afe8ffdf319a7db925be317a9d5",
+      "ce375fa4821824b1d8f0f91cf0026b1a6ecd109694710a4297a1841a30a57bf4",
+      "07146fd85aa03485271591b3ef17a3355ce1d963a995c53a53c6bbe920a395cd",
+      "7ff179643c3f2bc98bc3f42d9ff1e00f0bfbb6177caa991f03692ada2b31f2c0",
+      "0f6e1f81a7bc6aeb4dd8b00059701013bdc37a286d3153c7ed2517a444a4cd2d",
+      "ec46fb1bf96304eb170f6ffe0e1c23f02f8c629d007eaec3d813c846222029f9",
+      "e7465fbcb8afb225ec4a57dba8a3bab0a694ef0e486fbf7373b6594db1424aab",
+      "a475084c11f0517aa79e785cf7387951d59dab3235a0315f2a014a58e06ecc9b",
+      "6907b8cb4c6f4f94903391caf2d906427df616738eae6fa8756950ad3b96579c",
+      "5dfb7d452d47135336e185029011855e376759edb4ae93f42586f2da3159df8d",
+      "bf32fce8d129d282dd4456256b6235df84e9feabc35ef34c51b56856c6fd54c1",
+      "377704336dabf15975cd1b32a99bd178abe2d811787a65e46dd13b4661fc4bc3",
+      "2a8a115989d2db94e3f03ce65677927d1157e32d901cf4f77b174ea1c5ebde39",
+      "de792c136c0c1d32865eea3f2c9cb48819e20a7bc8b172bf89b7da414407437b",
+      "a4499c8cd5a77c98aa8fed4607b96467580e94de06a617dd9f5fc94955887e26",
+      "055320d8090df153ace9e14dc699af77c2beb663c689b86a336158e16b6d5af1",
+      "e2a08713a43a12f49455e784cd96f9e9cf7ed1a32cf592be6df8900fe14b1a0c",
+      "cf4da0048b9f2e17aa339685fc2e0b4b1a0072e6a2cfdb1f3799fd96995eca95",
+      "c3f199e473bb2828fb98c57876b0d699f64cd56a72f9a0b14318fdc539abd644",
+      "a494472eed55f0b7bdf295ec8a2ba42ab226a3fb2180aedad2c80b7e6dcdd9da"
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "credits": [
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "name": "정방폭포",
+  "title": "정방폭포",
+  "region": "서귀포시 동홍동",
+  "place": "절벽과 하천은 지도에 맞췄고, 폭포 높이는 23m로 그렸어요. 물보라와 소나무, 옛 그림 속 배의 크기와 움직임은 미니어처에 맞게 표현했어요.",
+  "isoLabel": "폭포 전경",
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "물줄기 양옆을 보세요. 높이 23m인 폭포를 따라 암벽이 기둥처럼 갈라져 있어요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500531"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "boats",
+      "label": "정방탐승",
+      "camera": {
+        "yaw": -61,
+        "pitch": 20,
+        "zoom": 2.03,
+        "x": -6,
+        "y": -7,
+        "z": 11
+      },
+      "note": {
+        "text": "옛 그림 「정방탐승」에는 정방폭포 앞바다에 배를 띄우고 경치를 즐기는 사람들이 나와요.",
+        "source": "국가유산청",
+        "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1353900430000&ctptUid=13898859735441805923"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "falls",
+      "label": "폭포 물줄기",
+      "camera": {
+        "yaw": -53,
+        "pitch": 21,
+        "zoom": 3.9,
+        "x": -7,
+        "y": 3,
+        "z": 12
+      }
+    },
+    {
+      "id": "shore",
+      "label": "바닷가 돌밭",
+      "camera": {
+        "yaw": -95,
+        "pitch": 24,
+        "zoom": 2.9,
+        "x": 31,
+        "y": 2,
+        "z": 8
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -62,
+      "pitch": 32,
+      "zoom": 1.43,
+      "x": -2,
+      "y": -6,
+      "z": 11
+    },
+    "bird": {
+      "yaw": -85,
+      "pitch": 72,
+      "zoom": 0.95,
+      "x": 0,
+      "y": 0,
+      "z": 10
+    }
+  },
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "절벽과 하천은 지도에 맞췄고, 폭포 높이는 23m로 그렸어요. 물보라와 소나무, 옛 그림 속 배의 크기와 움직임은 미니어처에 맞게 표현했어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500531"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "timezone": "Asia/Seoul",
+  "styles": {
+    "default": {
+      "facade": "plain",
+      "wall": "#e2d9c4",
+      "levels": 1,
+      "floor": 2.8,
+      "roof": "flat",
+      "flatRoof": "#909995",
+      "shop": "none",
+      "rooftop": "none",
+      "parapet": 0.12
+    }
+  },
+  "palette": {
+    "ground": "#d2c9b2",
+    "pavement": "#c6c3b7",
+    "road": "#969e9b",
+    "walk": "#d2cebd",
+    "grass": "#9ab679",
+    "water": "#60b5b9",
+    "slab": "#a59882",
+    "marking": "#f2eddb",
+    "kerb": "#aaa799",
+    "paving": "#c3bba7"
+  },
+  "paving": {
+    "style": "slabs",
+    "size": 1.6
+  },
+  "lamp": {
+    "colour": "#576968",
+    "height": 4.6,
+    "head": "#ffedc2"
+  },
+  "vehicles": {
+    "kinds": [
+      "hatch",
+      "small"
+    ],
+    "colours": [
+      "#f2efdf",
+      "#829caa",
+      "#727c80"
+    ],
+    "plate": "#eeeeda"
+  },
+  "people": {
+    "clothes": [
+      "#ad4b39",
+      "#778e94",
+      "#e1c876",
+      "#58766c",
+      "#d5bbaa"
+    ],
+    "umbrellas": [
+      "#bb6449",
+      "#597d84",
+      "#ddc272"
+    ]
+  },
+  "months": [
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "rain",
+    "rain",
+    "clear",
+    "clear",
+    "clear",
+    "clear",
+    "clear"
+  ],
+  "seasonLabel": "날씨",
+  "credits": [
+    {
+      "label": "지형 · Mapzen / USGS",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    },
+    {
+      "label": "Pocket City · April Zhu",
+      "url": "https://april-zhu.com/pocketcity"
+    }
+  ],
+  "name": "성산일출봉",
+  "title": "성산일출봉",
+  "region": "서귀포시 성산읍",
+  "place": "바다에서 바라본 일출봉과 분화구를 담았어요. 정상 전망대를 누르면 나무 계단까지 가까이 볼 수 있어요.",
+  "isoLabel": "일출봉 전경",
+  "seasons": [
+    {
+      "id": "clear",
+      "label": "기본 풍경",
+      "note": {
+        "text": "분화구 안쪽에는 억새가 자라요. 가장자리에는 성벽을 닮은 바위 봉우리들이 솟아 있어요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349"
+      }
+    },
+    {
+      "id": "rain",
+      "label": "장맛비",
+      "icon": "spring",
+      "wet": true,
+      "wx": "rain",
+      "umbrellas": 0.84,
+      "boats": 0.2,
+      "crowd": 0.15,
+      "note": {
+        "text": "제주는 남서쪽에서 오는 여름 몬순의 영향을 일찍 받는 곳이에요.",
+        "source": "기상청",
+        "url": "https://www.weather.go.kr/w/climate/statistics/region.do?area=9"
+      }
+    }
+  ],
+  "occasions": [
+    {
+      "id": "sunrise",
+      "label": "해돋이",
+      "camera": {
+        "yaw": 178,
+        "pitch": 19,
+        "zoom": 1.48,
+        "x": 0,
+        "y": 5,
+        "z": 55
+      },
+      "note": {
+        "text": "정상에서 동쪽 바다를 바라보면 수평선 너머로 해가 떠올라요.",
+        "source": "제주관광공사",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "deck",
+      "label": "정상 전망대",
+      "camera": {
+        "yaw": -150,
+        "pitch": 26,
+        "zoom": 3.25,
+        "x": -7,
+        "y": 0,
+        "z": 58
+      }
+    },
+    {
+      "id": "rim",
+      "label": "분화구 가장자리",
+      "camera": {
+        "yaw": 172,
+        "pitch": 22,
+        "zoom": 2.05,
+        "x": 23,
+        "y": 27,
+        "z": 57
+      }
+    }
+  ],
+  "cameras": {
+    "iso": {
+      "yaw": -105,
+      "pitch": 24,
+      "zoom": 0.245,
+      "x": 222,
+      "y": -121,
+      "z": -5
+    },
+    "bird": {
+      "yaw": -90,
+      "pitch": 72,
+      "zoom": 0.193,
+      "x": 162,
+      "y": -111,
+      "z": -10
+    }
+  },
+  "notes": [
+    {
+      "title": "이 풍경을 그린 방법",
+      "text": "바다에서 바라본 일출봉과 분화구를 담았어요. 정상 전망대를 누르면 나무 계단까지 가까이 볼 수 있어요.",
+      "links": [
+        {
+          "label": "제주관광공사",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349"
+        }
+      ]
+    }
+  ],
+  "extentLabel": "1,080 × 1,080 m",
+  "maxZoom": 8,
+  "orbitAmount": 0.055
+}

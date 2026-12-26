@@ -3,10 +3,14 @@ import base64
 import json
 import mimetypes
 import re
+import sys
 from pathlib import Path
 
-from catalog import AUDIO, HERE, PROJECT, eligible_questions, learner_question
-from vocabulary import vocabulary
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from hanarabong.catalog import AUDIO, HERE, PROJECT, eligible_questions, learner_question
+from hanarabong.vocabulary import vocabulary
 
 PUBLIC = HERE / 'public'
 OUTPUT = HERE / '하나라봉.html'
@@ -28,12 +32,16 @@ def main():
 
     html = (PUBLIC / 'index.html').read_text()
     html = re.sub(r'<link rel="preload"[^>]+>\n', '', html)
-    html = html.replace('<script src="app.js" defer></script>', '')
+    html = re.sub(r'<a [^>]*data-online-game[^>]*>[^<]*</a>', '', html)
+    scripts = ['explore.js', 'app.js']
+    for script in scripts:
+        html = html.replace(f'<script src="{script}" defer></script>', '')
     html = html.replace('href="fruit.svg"', 'data-file-href="fruit.svg"')
     html = re.sub(r'src="(fruit\.svg|assets/[^"]+)"', r'data-file-src="\1"', html)
     html = re.sub(r'srcset="(assets/[^"]+)"', r'data-file-srcset="\1"', html)
+    shared_styles = ('masthead.css', 'music-volume.css')
     bundle = {'questions': questions, 'words': vocabulary(), 'files': {url: embed(path) for url, path in files.items()},
-              'css': (PUBLIC / 'style.css').read_text()}
+              'css': '\n'.join((PUBLIC / sheet).read_text() for sheet in (*shared_styles, 'style.css'))}
     data = json.dumps(bundle, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     loader = """<script>
 const packed = JSON.parse(document.getElementById('book-data').textContent);
@@ -49,6 +57,8 @@ document.head.append(styles);
 document.getElementById('book-data').remove();
 delete packed.files;
 </script>"""
+    for sheet in shared_styles:
+        html = html.replace(f'<link rel="stylesheet" href="{sheet}">\n', '')
     html = html.replace('<link rel="stylesheet" href="style.css">',
                         '<script type="application/json" id="book-data">' + data + '</script>' + loader)
     boot = """document.querySelectorAll('[data-file-srcset]').forEach(el => { el.srcset = media[el.dataset.fileSrcset]; });
@@ -57,7 +67,7 @@ document.querySelectorAll('[data-file-href]').forEach(el => { el.href = media[el
     licenses = '\n\n'.join(p.read_text() for p in [fonts / 'LICENSE.txt', *sorted((PUBLIC / 'assets').glob('*LICENSE.txt'))])
     credits = '낭독: VoxCPM2, AI Hub 71558 + Kakao Brain JSS, 목소리 03. 문장: 제주특별자치도 생활방언.'
     html = html.replace('</body>', f'<script type="text/plain" id="credits">{credits}\n{licenses}</script>\n'
-                        '<script>' + boot + '\n' + (PUBLIC / 'app.js').read_text() + '</script></body>')
+                        '<script>' + boot + '\n' + '\n'.join((PUBLIC / script).read_text() for script in scripts) + '</script></body>')
     temporary = OUTPUT.with_suffix('.tmp')
     temporary.write_text(html, encoding='utf-8')
     temporary.replace(OUTPUT)
